@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-18T17:59:11+09:00",
-  "updatedLabel": "2026년 12월 18일 17:59 (한국시각)",
+  "updatedAt": "2026-12-19T09:51:44+09:00",
+  "updatedLabel": "2026년 12월 19일 09:51 (한국시각)",
   "fng": {
-    "score": 32.0,
+    "score": 40.4,
     "rating": "fear",
     "previousClose": 32.0,
     "week": 27.8,
     "month": 29.9,
     "year": 42.4,
-    "cnnTimestamp": "2026-12-18T08:40:01+00:00",
+    "cnnTimestamp": "2026-12-18T23:59:51+00:00",
     "source": "CNN Fear & Greed Index",
     "stale": false
   },
-  "vix": 20.38,
+  "vix": 17.39,
   "ndx": {
-    "last": 27406.3,
-    "ma200": 28225.84,
+    "last": 27826.76,
+    "ma200": 28239.87,
     "high52w": 31224.69,
-    "drawdown": -12.23,
-    "maGap": -2.9,
+    "drawdown": -10.88,
+    "maGap": -1.46,
     "days": 300
   },
   "errors": []
