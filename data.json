@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T10:53:18+09:00",
-  "updatedLabel": "2026년 12월 31일 10:53 (한국시각)",
+  "updatedAt": "2026-12-31T18:58:17+09:00",
+  "updatedLabel": "2026년 12월 31일 18:58 (한국시각)",
   "fng": {
     "score": 44.4,
     "rating": "fear",
-    "previousClose": 49.2,
-    "week": 51.7,
+    "previousClose": 44.4,
+    "week": 52.4,
     "month": 30.0,
-    "year": 46.1,
-    "cnnTimestamp": "2026-12-30T23:59:53+00:00",
+    "year": 43.3,
+    "cnnTimestamp": "2026-12-31T09:40:46+00:00",
     "source": "CNN Fear & Greed Index",
     "stale": false
   },
